@@ -1,0 +1,27 @@
+{
+  "name": "orbitdeck-spatial-ai",
+  "version": "1.0.0",
+  "description": "Zero-dependency WebGL 2 + WebXR + PICO OS 6 WebSpatial 3D workstation for multi-agent AI workflows.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "test": "node --test tests/orbitdeck.test.mjs",
+    "check": "node --check src/math3d.mjs && node --check src/workflow-engine.mjs && node --check src/spatial-panels.mjs && node --check src/webgl2-renderer.mjs && node --check src/webxr-bridge.mjs && node --check src/app.mjs && node --check tests/orbitdeck.test.mjs"
+  },
+  "keywords": [
+    "webxr",
+    "webspatial",
+    "pico",
+    "pico-os-6",
+    "spatial-computing",
+    "webgl2",
+    "agentic-workflow",
+    "ai-agents",
+    "6dof",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

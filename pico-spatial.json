@@ -1,0 +1,61 @@
+{
+  "schema": "pico-spatial-web/v1",
+  "appId": "io.orbitdeck.spatial.ai",
+  "name": "OrbitDeck Spatial AI",
+  "version": "1.0.0",
+  "license": "MIT",
+  "targetPlatforms": [
+    "PICO OS 6 (WebSpatial Runtime)",
+    "PICO Browser (WebXR 1.0)",
+    "PICO Emulator (Desktop + XR Preview)",
+    "Chromium / Quest / Desktop 6DoF WebGL 2"
+  ],
+  "webxr": {
+    "preferredSessionModes": [
+      "immersive-ar",
+      "immersive-vr",
+      "inline"
+    ],
+    "requiredFeatures": [
+      "local-floor"
+    ],
+    "optionalFeatures": [
+      "bounded-floor",
+      "hand-tracking",
+      "layers"
+    ],
+    "passthroughBackgroundAlpha": 0.0,
+    "targetFps": 90
+  },
+  "webspatial": {
+    "entryUrl": "./index.html",
+    "manifest": "./manifest.webmanifest",
+    "mainScene": {
+      "widthPx": 1680,
+      "heightPx": 1020,
+      "curvedArcRadiusMeters": 2.65,
+      "eyeHeightMeters": 1.45,
+      "spatialPanels": [
+        "workflow-canvas",
+        "decision-trace",
+        "telemetry-readout",
+        "spatial-tool-dock"
+      ]
+    }
+  },
+  "inputProfiles": [
+    "pico-4-controller-6dof-ray",
+    "webxr-hand-pinch-select",
+    "gaze-dwell-fallback",
+    "desktop-mouse-wasd-6dof"
+  ],
+  "privacy": {
+    "cookies": false,
+    "localStorage": false,
+    "sessionStorage": false,
+    "indexedDB": false,
+    "telemetryBeacons": false,
+    "externalCdn": false,
+    "byokStorageMode": "memory-only"
+  }
+}

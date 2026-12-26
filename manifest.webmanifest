@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "OrbitDeck Spatial AI",
+  "short_name": "OrbitDeck XR",
+  "description": "Zero-dependency 3D WebXR & PICO OS 6 WebSpatial multi-agent AI workflow workstation.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "minimal-ui",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "landscape",
+  "background_color": "#050914",
+  "theme_color": "#081426",
+  "categories": [
+    "productivity",
+    "developer",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "xr_main_scene": {
+    "default_size": {
+      "width": 1680,
+      "height": 1020
+    },
+    "min_size": {
+      "width": 960,
+      "height": 640
+    },
+    "resizable": true,
+    "world_scaling": "dynamic"
+  }
+}
